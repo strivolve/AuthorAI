@@ -10,12 +10,12 @@ const Modal = ({ isOpen, onClose, title, children }) => {
           className="fixed inset-0 bg-black/10 bg-opacity-25 transition-opacity"
           onClick={onClose}
         ></div>
-        <div className="bg-white rounded-lg shadow-xl max-w-md w-full p-6 relative text-left">
+        <div className="bg-slate-950 rounded-lg shadow-xl max-w-md w-full p-6 relative text-left border border-slate-800">
           <div className="flex items-center justify-between mb-4">
-            <h3 className="text-lg font-semibold text-slate-900">{title}</h3>
+            <h3 className="text-lg font-semibold text-slate-100">{title}</h3>
             <button
               onClick={onClose}
-              className="text-slate-400 hover:text-slate-600 p-1 rounded-full hover:bg-slate-100 transition-colors"
+              className="text-slate-400 hover:text-slate-100 p-1 rounded-full hover:bg-slate-800 transition-colors"
             >
               <X className="w-5 h-5" />
             </button>

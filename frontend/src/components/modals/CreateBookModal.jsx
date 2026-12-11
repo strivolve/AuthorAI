@@ -133,11 +133,11 @@ const CreateBookModal = ({ isOpen, onClose, onBookCreated }) => {
       {step === 1 && (
         <div className="space-y-5">
           <div className="flex items-center gap-2 mb-6">
-            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-violet-100 text-violet-600 text-sm font-semibold">
+            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-slate-800 text-blue-400 text-sm font-semibold">
               1
             </div>
-            <div className="flex-1 h-0.5 bg-gray-200"></div>
-            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-gray-100 text-gray-400 text-sm font-semibold">
+            <div className="flex-1 h-0.5 bg-slate-700"></div>
+            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-slate-800 text-slate-400 text-sm font-semibold">
               2
             </div>
           </div>
@@ -199,20 +199,20 @@ const CreateBookModal = ({ isOpen, onClose, onBookCreated }) => {
         <div className="space-y-5">
           {/* Progress indicator */}
           <div className="flex items-center gap-2 mb-6">
-            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-violet-100 text-violet-600 text-sm font-semibold">
+            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-slate-800 text-blue-400 text-sm font-semibold">
               ✔
             </div>
-            <div className="flex-1 h-0.5 bg-violet-600"></div>
-            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-violet-100 text-violet-600 text-sm font-semibold">
+            <div className="flex-1 h-0.5 bg-blue-500"></div>
+            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-slate-800 text-blue-400 text-sm font-semibold">
               2
             </div>
           </div>
 
           <div className="flex items-center justify-between mb-4">
-            <h3 className="text-lg font-semibold text-gray-900">
+            <h3 className="text-lg font-semibold text-slate-100">
               Review Chapters
             </h3>
-            <span>{chapters.length} chapters</span>
+            <span className="text-slate-400">{chapters.length} chapters</span>
           </div>
 
           <div
@@ -220,9 +220,9 @@ const CreateBookModal = ({ isOpen, onClose, onBookCreated }) => {
             className="space-y-3 max-h-96 overflow-y-auto pr-1"
           >
             {chapters.length === 0 ? (
-              <div className="text-center py-12 px-4 bg-gray-50 rounded-xl">
-                <BookOpen className="w-12 h-12 text-gray-300 mx-auto mb-3" />
-                <p className="text-gray-500 text-sm">
+              <div className="text-center py-12 px-4 bg-slate-900 rounded-xl">
+                <BookOpen className="w-12 h-12 text-slate-400 mx-auto mb-3" />
+                <p className="text-slate-400 text-sm">
                   No chapters yet. Add one to get started.
                 </p>
               </div>
@@ -230,10 +230,10 @@ const CreateBookModal = ({ isOpen, onClose, onBookCreated }) => {
               chapters.map((chapters, index) => (
                 <div
                   key={index}
-                  className="group border border-gray-200 rounded-xl hover:border-gray-300 hover:shadow-sm transition-all bg-white p-3"
+                  className="group border border-slate-800 rounded-xl hover:border-slate-700 hover:shadow-sm transition-all bg-slate-950 p-3"
                 >
                   <div className="flex items-start gap-3 mb-3">
-                    <div className="flex items-center justify-center w-6 h-6 rounded-full bg-violet-50 text-violet-600 text-xs font-semibold flex-shrink-0 mt-2">
+                    <div className="flex items-center justify-center w-6 h-6 rounded-full bg-slate-800 text-blue-400 text-xs font-semibold flex-shrink-0 mt-2">
                       {index + 1}
                     </div>
                     <input
@@ -243,7 +243,7 @@ const CreateBookModal = ({ isOpen, onClose, onBookCreated }) => {
                         handleChapterChange(index, "title", e.target.value);
                       }}
                       placeholder="Chapter Title"
-                      className="flex-1 text-base font-medium text-gray-900 bg-transparent border-none focus:outline-none focus:ring-0 p-0"
+                      className="flex-1 text-base font-medium text-slate-100 bg-transparent border-none focus:outline-none focus:ring-0 p-0"
                     />
                     <button
                       onClick={() => handleDeleteChapter(index)}
@@ -260,14 +260,14 @@ const CreateBookModal = ({ isOpen, onClose, onBookCreated }) => {
                     }
                     placeholder="Brief description of what this chapter covers..."
                     rows={2}
-                    className="w-full pl-9 text-sm text-gray-600 bg-transparent border-none focus:outline-none focus:ring-0 resize-none placeholder-gray-400 overflow-auto leading-snug"
+                    className="w-full pl-9 text-sm text-slate-300 bg-transparent border-none focus:outline-none focus:ring-0 resize-none placeholder-slate-500 overflow-auto leading-snug"
                   />
                 </div>
               ))
             )}
           </div>
 
-          <div className="flex items-center justify-between pt-4 border-t border-gray-100">
+          <div className="flex items-center justify-between pt-4 border-t border-slate-800">
             <Button variant="ghost" onClick={() => setStep(1)} icon={ArrowLeft}>
               Back
             </Button>

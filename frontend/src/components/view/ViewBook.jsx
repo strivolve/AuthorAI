@@ -26,7 +26,7 @@ const ViewBook = ({ book }) => {
       .join("");
   };
   return (
-    <div className="flex h-[calc(100vh-64px)] bg-white text-gray-900">
+    <div className="flex h-[calc(100vh-64px)] bg-slate-950 text-slate-100">
       <ViewChapterSidebar
         book={book}
         selectedChapterIndex={selectedChapterIndex}
@@ -38,11 +38,11 @@ const ViewBook = ({ book }) => {
       {/* Main Content */}
       <main className="flex-1 flex flex-col overflow-hidden">
         {/* Header */}
-        <header className="flex items-center justify-between p-4 border-b border-gray-100">
+        <header className="flex items-center justify-between p-4 border-b border-slate-800">
           <div className="flex items-center gap-4">
             <button
               onClick={() => setSidebarOpen(true)}
-              className="lg:hidden gap-4 hover:bg-gray-100 rounded-lg transition-colors"
+              className="lg:hidden gap-4 hover:bg-slate-800 rounded-lg transition-colors"
             >
               <Menu className="w-5 h-5" />
             </button>
@@ -50,7 +50,7 @@ const ViewBook = ({ book }) => {
               <h1 className="font-semibold text-base md:text-lg truncate">
                 {book.title}
               </h1>
-              <p className="text-sm text-gray-500">by {book.author}</p>
+              <p className="text-sm text-slate-400">by {book.author}</p>
             </div>
           </div>
 
@@ -59,14 +59,14 @@ const ViewBook = ({ book }) => {
             <div className="flex items-center gap-2 mr-4">
               <button
                 onClick={() => setFontSize(Math.max(14, fontSize - 2))}
-                className="p-2 hover:bg-gray-100 rounded-lg transition-colors text-sm font-bold"
+                className="p-2 hover:bg-slate-800 rounded-lg transition-colors text-sm font-bold"
               >
                 A-
               </button>
-              <span className="text-sm text-gray-500">{fontSize}px</span>
+              <span className="text-sm text-slate-400">{fontSize}px</span>
               <button
                 onClick={() => setFontSize(Math.min(24, fontSize + 2))}
-                className="p-2 hover:bg-gray-100 rounded-lg transition-colors text-lg font-bold"
+                className="p-2 hover:bg-slate-800 rounded-lg transition-colors text-lg font-bold"
               >
                 A+
               </button>
@@ -78,7 +78,7 @@ const ViewBook = ({ book }) => {
         <div className="flex-1 overflow-y-auto">
           <div className="max-w-4xl mx-auto px-6 py-12">
             {/* Chapter Title */}
-            <h1 className="text-xl md:text-3xl font-bold mb-8 leading-tight">
+            <h1 className="text-xl md:text-3xl font-bold mb-8 leading-tight text-slate-100">
               {selectedChapter.title}
             </h1>
 
@@ -96,19 +96,19 @@ const ViewBook = ({ book }) => {
             />
 
             {/* Navigation */}
-            <div className="flex justify-between items-center mt-16 pt-8 border-t border-gray-300">
+            <div className="flex justify-between items-center mt-16 pt-8 border-t border-slate-800">
               <button
                 onClick={() =>
                   setSelectedChapterIndex(Math.max(0, selectedChapterIndex - 1))
                 }
                 disabled={selectedChapterIndex === 0}
-                className="flex items-center gap-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                className="flex items-center gap-2 px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 <ChevronLeft className="w-4 h-4" />
                 Previous Chapter
               </button>
 
-              <span className="text-sm text-gray-500">
+              <span className="text-sm text-slate-400">
                 {selectedChapterIndex + 1} of {book.chapters.length}
               </span>
 
@@ -119,7 +119,7 @@ const ViewBook = ({ book }) => {
                   )
                 }
                 disabled={selectedChapterIndex === book.chapters.length - 1}
-                className="flex items-center gap-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                className="flex items-center gap-2 px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 Next Chapter
                 <ChevronLeft className="w-4 h-4 rotate-180" />
@@ -145,7 +145,7 @@ const ViewBook = ({ book }) => {
 
         .reading-content strong {
           font-weight: 600;
-          color: #1f2937;
+          color: #e2e8f0;
         }
 
         .reading-content em {

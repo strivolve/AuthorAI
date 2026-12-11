@@ -12,11 +12,11 @@ import { API_PATHS } from "../utils/apiPaths";
 import CreateBookModel from "../components/modals/CreateBookModal";
 
 const BookCardSkeleton = () => (
-  <div className="animate-pulse bg-white border border-slate-200 rounded-lg shadow-sm">
-    <div className="w-full aspect-[16/25] bg-slate-200 rounded-t-lg"></div>
+  <div className="animate-pulse bg-slate-900 border border-slate-800 rounded-lg shadow-sm">
+    <div className="w-full aspect-[16/25] bg-slate-800 rounded-t-lg"></div>
     <div className="p-4">
-      <div className="h-6 bg-slate-200 rounded w-3/4 mb-2"></div>
-      <div className="h-4 bg-slate-200 rounded w-1/2"></div>
+      <div className="h-6 bg-slate-700 rounded w-3/4 mb-2"></div>
+      <div className="h-4 bg-slate-700 rounded w-1/2"></div>
     </div>
   </div>
 );
@@ -31,9 +31,9 @@ const ConfirmationModal = ({ isOpen, onClose, onConfirm, title, message }) => {
           className="fixed inset-0 bg-black/50 bg-opacity-25 transition-opacity"
           onClick={onClose}
         ></div>
-        <div className="bg-white rounded-lg shadow-lg max-w-md w-full p-6 relative">
-          <h3 className="text-lg font-semibold text-slate-900 mb-4">{title}</h3>
-          <p className="text-slate-600 mb-6">{message}</p>
+        <div className="bg-slate-950 rounded-lg shadow-lg max-w-md w-full p-6 relative border border-slate-800">
+          <h3 className="text-lg font-semibold text-slate-100 mb-4">{title}</h3>
+          <p className="text-slate-400 mb-6">{message}</p>
           <div className="flex justify-end space-x-3">
             <Button variant="secondary" onClick={onClose}>
               Cancel
@@ -105,8 +105,8 @@ const DashboardPage = () => {
       <div className="container mx-auto p-6">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h1 className="text-lg font-bold text-slate-900">All eBooks</h1>
-            <p className="text-[13px] text-slate-600 mt-1">
+            <h1 className="text-lg font-bold text-slate-100">All eBooks</h1>
+            <p className="text-[13px] text-slate-400 mt-1">
               Create, edit, and manage all your AI-generated eBooks.
             </p>
           </div>
@@ -126,15 +126,15 @@ const DashboardPage = () => {
             ))}
           </div>
         ) : books.length === 0 ? (
-          <div className="flex flex-col items-center justify-center py-12 text-center border-2 border-dashed border-slate-200 rounded-xl mt-8">
-            <div className="w-16 h-16 bg-slate-100 rounded-full flex items-center justify-center mb-4">
+          <div className="flex flex-col items-center justify-center py-12 text-center border-2 border-dashed border-slate-800 rounded-xl mt-8 bg-slate-950">
+            <div className="w-16 h-16 bg-slate-800 rounded-full flex items-center justify-center mb-4">
               <Book className="w-8 h-8 text-slate-400" />
             </div>
-            <h3 className="text-lg font-medium text-slate-900 mb-2">
+            <h3 className="text-lg font-medium text-slate-100 mb-2">
               No eBooks Found
             </h3>
-            <p className="text-slate-500 mb-6 max-w-md">
-              You haven't created any eBooks yet. Get started by v\creating your
+            <p className="text-slate-400 mb-6 max-w-md">
+              You haven't created any eBooks yet. Get started by creating your
               first one.
             </p>
             <Button onClick={handleCreateBookClick} icon={Plus}>

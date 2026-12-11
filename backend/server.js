@@ -10,6 +10,7 @@ const authRoutes = require("./routes/authRoutes");
 const bookRoutes = require("./routes/bookRoutes");
 const aiRoutes = require("./routes/aiRoutes");
 const exportRoutes = require("./routes/exportRoutes");
+const audiobookRoutes = require("./routes/audiobookRoutes");
 
 const app = express();
 
@@ -29,6 +30,7 @@ connectDB();
 app.use(express.json());
 
 // Static folders for uploads
+app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 app.use("/backend/uploads", express.static(path.join(__dirname, "uploads")));
 
 // Routes here
@@ -36,6 +38,7 @@ app.use("/api/auth", authRoutes);
 app.use("/api/books", bookRoutes);
 app.use("/api/ai", aiRoutes);
 app.use("/api/export", exportRoutes);
+app.use("/api/audiobook", audiobookRoutes);
 
 // Global error handler middleware
 app.use((err, req, res, next) => {
@@ -51,5 +54,5 @@ app.use((err, req, res, next) => {
 });
 
 // Start Server
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 8000;
 app.listen(PORT, () => console.log(`Server is running on port ${PORT}`));

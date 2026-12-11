@@ -10,10 +10,10 @@ const BookCard = ({ book, onDelete }) => {
     : "";
   return (
     <div
-      className="group relative bg-white rounded-xl overflow-hidden border border-gray-100 hover:border-gray-200 transition-all duration-300 hover:shadow-xl hover:shadow-gray-100/50 hover:-translate-y-1 cursor-pointer"
+      className="group relative bg-slate-950 rounded-xl overflow-hidden border border-slate-800 hover:border-blue-500/40 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/20 hover:-translate-y-1 cursor-pointer"
       onClick={() => navigate(`/view-book/${book._id}`)}
     >
-      <div className="relative overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100">
+      <div className="relative overflow-hidden bg-gradient-to-br from-slate-900 to-slate-950">
         <img
           src={coverImageUrl}
           alt={book.title}
@@ -29,29 +29,29 @@ const BookCard = ({ book, onDelete }) => {
               e.stopPropagation();
               navigate(`/editor/${book._id}`);
             }}
-            className="w-8 h-8 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg hover:bg-white transition-colors cursor-pointer"
+            className="w-8 h-8 bg-white/95 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg hover:bg-slate-100 transition-colors cursor-pointer"
           >
-            <Edit className="w-4 h-4 text-gray-700" />
+            <Edit className="w-4 h-4 text-slate-950" />
           </button>
           <button
             onClick={(e) => {
               e.stopPropagation();
               onDelete(book._id);
             }}
-            className="w-8 h-8 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg hover:bg-red-50 group/delete transition-colors cursor-pointer"
+            className="w-8 h-8 bg-slate-900/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg hover:bg-red-600/10 group/delete transition-colors cursor-pointer"
           >
-            <Trash2 className="w-4 h-4 text-red-500 group-hover/delete:text-red-600" />
+            <Trash2 className="w-4 h-4 text-red-400 group-hover/delete:text-red-500" />
           </button>
         </div>
       </div>
 
       <div className="absolute bottom-0 left-0 right-0 p-5 text-white">
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent backdrop-blur-xs"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent backdrop-blur-xs"></div>
         <div className="relative">
           <h3 className="font-semibold text-white text-sm leading-tight line-clamp-2 mb-1">
             {book.title}
           </h3>
-          <p className="text-[13px] text-gray-300 font-medium">{book.author}</p>
+          <p className="text-[13px] text-slate-400 font-medium">{book.author}</p>
         </div>
       </div>
 

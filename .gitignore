@@ -3,6 +3,8 @@ node_modules/
 
 # Environment variables
 .env
+.env.*
+!.env.example
 
 # Logs
 *.log
@@ -13,3 +15,7 @@ build/
 
 # OS files
 .DS_Store
+
+# User generated content (book covers, audio, and other uploads)
+backend/uploads/*
+!backend/uploads/.gitkeep

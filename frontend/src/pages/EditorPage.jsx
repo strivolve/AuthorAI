@@ -76,6 +76,7 @@ const EditorPage = () => {
     const newChapter = {
       title: `Chapter ${book.chapters.length + 1}`,
       content: "",
+      audiobookUrl: "",
     };
     const updatedChapters = [...book.chapters, newChapter];
     setBook((prev) => ({ ...prev, chapters: updatedChapters }));
@@ -181,6 +182,19 @@ const EditorPage = () => {
     }
   };
 
+  const handleAudiobookGenerated = async (index, audiobookUrl) => {
+    const updatedChapters = [...book.chapters];
+    updatedChapters[index] = {
+      ...updatedChapters[index],
+      audiobookUrl,
+      audioUrl: audiobookUrl,
+    };
+
+    const updatedBook = { ...book, chapters: updatedChapters };
+    setBook(updatedBook);
+    await handleSaveChanges(updatedBook, false);
+  };
+
   const handleExportPDF = async () => {
     toast.loading("Generating PDF...");
 
@@ -233,14 +247,14 @@ const EditorPage = () => {
 
   if (isLoading || !book) {
     return (
-      <div className="flex h-screen items-center justify-center">
+      <div className="flex h-screen items-center justify-center bg-slate-950 text-slate-100">
         <p>Loading Editor...</p>
       </div>
     );
   }
   return (
     <>
-      <div className="flex bg-slate-50 font-sans relative min-h-screen">
+      <div className="flex bg-slate-950 font-sans relative min-h-screen">
         {/* Mobile Sidebar */}
         {isSidebarOpen && (
           <div
@@ -253,7 +267,7 @@ const EditorPage = () => {
               aria-hidden="true"
               onClick={() => setIsSidebarOpen(false)}
             ></div>
-            <div className="relative flex-1 flex flex-col max-w-xs w-full bg-white">
+            <div className="relative flex-1 flex flex-col max-w-xs w-full bg-slate-950 border-r border-slate-800">
               <div className="absolute top-0 right-0 -mr-12 pt-2">
                 <button
                   type="button"
@@ -301,21 +315,21 @@ const EditorPage = () => {
         </div>
 
         <main className="flex-1 h-full flex flex-col">
-          <header className="sticky top-0 z-10 bg-white/80 backdrop-blur-sm border-b border-slate-200 p-4 flex justify-between items-center">
+          <header className="sticky top-0 z-10 bg-slate-900/90 backdrop-blur-sm border-b border-slate-800 p-4 flex justify-between items-center">
             <div className="flex items-center gap-2">
               <button
-                className="md:hidden p-2 text-slate-500 hover:text-slate-800"
+                className="md:hidden p-2 text-slate-200 hover:text-slate-100"
                 onClick={() => setIsSidebarOpen(true)}
               >
                 <Menu className="w-6 h-6" />
               </button>
-              <div className="hidden sm:flex space-x-1 bg-slate-100 p-1 rounded-lg">
+              <div className="hidden sm:flex space-x-1 bg-slate-800 p-1 rounded-lg">
                 <button
                   onClick={() => setActiveTab("editor")}
                   className={`flex items-center justify-center flex-1 py-2 px-4 text-sm font-medium rounded-md transition-colors duration-200 ${
                     activeTab === "editor"
-                      ? "bg-white text-slate-800 shadow-sm"
-                      : "text-slate-500 hover:text-slate-700"
+                      ? "bg-slate-800 text-slate-100 shadow-sm"
+                      : "text-slate-400 hover:text-slate-200"
                   }`}
                 >
                   <Edit className="w-4 h-4 mr-2" />
@@ -325,8 +339,8 @@ const EditorPage = () => {
                   onClick={() => setActiveTab("details")}
                   className={`flex items-center justify-center flex-1 py-2 px-4 text-sm font-medium rounded-md transition-colors duration-200 whitespace-nowrap ${
                     activeTab === "details"
-                      ? "bg-white text-slate-800 shadow-sm"
-                      : "text-slate-500 hover:text-slate-700"
+                      ? "bg-slate-800 text-slate-100 shadow-sm"
+                      : "text-slate-400 hover:text-slate-200"
                   }`}
                 >
                   <NotebookText className="w-4 h-4 mr-2" />
@@ -339,7 +353,7 @@ const EditorPage = () => {
               <Dropdown
                 trigger={
                   <Button variant="secondary" icon={FileDown}>
-                    Export <ChevronDown className="w-4 h-4 ml-1" />
+                    Export <ChevronDown className="w-4 h-4 ml-1 text-slate-100" />
                   </Button>
                 }
               >
@@ -371,6 +385,7 @@ const EditorPage = () => {
                 onChapterChange={handleChapterChange}
                 onGenerateChapterContent={handleGenerateChapterContent}
                 isGenerating={isGenerating}
+                onAudiobookGenerated={handleAudiobookGenerated}
               />
             ) : (
               <BookDetailsTab

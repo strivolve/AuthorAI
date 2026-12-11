@@ -1,6 +1,5 @@
 const jwt = require("jsonwebtoken");
 const mongoose = require("mongoose");
-
 const User = require("../Models/User");
 
 // Helper: Generate JWT

@@ -45,4 +45,5 @@ const upload = multer({
   },
 }).single("coverImage"); // Field name for the uploaded file
 
+
 module.exports = upload;

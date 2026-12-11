@@ -1,4 +1,4 @@
-import { Lightbulb, BookOpen, Download, Library } from "lucide-react";
+import { Lightbulb, BookOpen, Download, Library, Headphones } from "lucide-react";
 
 export const FEATURES = [
   {
@@ -21,6 +21,13 @@ export const FEATURES = [
       "Export your ebook to PDF, and DOCX formats instantly, ready for publishing.",
     icon: Download,
     gradient: "from-emerald-500 to-teal-600",
+  },
+  {
+    title: "Audiobook Generator",
+    description:
+      "Create polished audiobook narration from your chapters with one click and share audio-ready stories.",
+    icon: Headphones,
+    gradient: "from-fuchsia-500 to-pink-600",
   },
   {
     title: "eBook Management",

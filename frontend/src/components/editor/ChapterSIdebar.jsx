@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import { ArrowLeft, Sparkles, Trash2, Plus, GripVertical } from "lucide-react";
+import { ArrowLeft, Sparkles, Trash2, Plus, GripVertical, Headphones } from "lucide-react";
 import { DndContext, closestCenter } from "@dnd-kit/core";
 import {
   SortableContext,
@@ -31,13 +31,13 @@ const SortableItem = ({
     <div
       ref={setNodeRef}
       style={style}
-      className="group flex items-center bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 relative overflow-hidden"
+      className="group flex items-center bg-slate-900 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 relative overflow-hidden"
     >
       <button
         className={`flex-1 flex items-center p-3 text-sm rounded-l-lg text-left transition-colors ${
           selectedChapterIndex === index
-            ? "bg-violet-50/50 text-violet-800 font-semibold"
-            : "text-slate-600 hover:bg-slate-100"
+            ? "bg-slate-800 text-blue-300 font-semibold"
+            : "text-slate-300 hover:bg-slate-800"
         }`}
         onClick={() => onSelectChapter(index)}
       >
@@ -47,8 +47,14 @@ const SortableItem = ({
           {...attributes}
         />
         <span className="truncate">{chapter.title}</span>
+        {(chapter.audiobookUrl || chapter.audioUrl) && (
+          <span className="ml-2 inline-flex items-center rounded-full bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-200">
+            <Headphones className="w-3.5 h-3.5 mr-1" />
+            Audio
+          </span>
+        )}
       </button>
-      <div className="flex items-center ml-2 bg-white opacity-0 group-hover:opacity-100 transition-opacity px-2 py-3 absolute right-0">
+      <div className="flex items-center ml-2 bg-slate-900 opacity-0 group-hover:opacity-100 transition-opacity px-2 py-3 absolute right-0">
         <Button
           variant="ghost"
           size="small"
@@ -58,7 +64,7 @@ const SortableItem = ({
           title="Generate content with AI"
         >
           {isGenerating !== index && (
-            <Sparkles className="w-3.5 h-3.5 text-violet-800" />
+            <Sparkles className="w-3.5 h-3.5 text-blue-400" />
           )}
         </Button>
         <Button
@@ -102,8 +108,8 @@ const ChapterSIdebar = ({
   };
 
   return (
-    <aside className="w-80 h-full bg-white border-r border-slate-200 flex flex-col">
-      <div className="p-4 border-b border-slate-200">
+    <aside className="w-80 h-full bg-slate-950 border-r border-slate-800 flex flex-col">
+      <div className="p-4 border-b border-slate-800">
         <Button
           variant="ghost"
           size="sm"
@@ -113,7 +119,7 @@ const ChapterSIdebar = ({
           Back to Dashboard
         </Button>
         <h2
-          className="text-base font-semibold text-slate-800 mt-4 truncate"
+          className="text-base font-semibold text-slate-100 mt-4 truncate"
           title={book.title}
         >
           {book.title}
@@ -145,7 +151,7 @@ const ChapterSIdebar = ({
           </SortableContext>
         </DndContext>
       </div>
-      <div className="p-4 border-t border-slate-200">
+      <div className="p-4 border-t border-slate-800">
         <Button
           variant="secondary"
           onClick={onAddChapter}

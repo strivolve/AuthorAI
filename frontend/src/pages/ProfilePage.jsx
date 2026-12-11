@@ -43,14 +43,14 @@ const ProfilePage = () => {
   return (
     <DashboardLayout activeMenu="profile">
       <div className="max-w-2xl mx-auto px-5">
-        <h1 className="text-xl md:text-2xl font-bold text-slate-900 mb-2 mt-10">
+        <h1 className="text-xl md:text-2xl font-bold text-slate-100 mb-2 mt-10">
           Profile
         </h1>
-        <p className="text-sm text-slate-600 mb-8">
+        <p className="text-sm text-slate-400 mb-8">
           Manage your account details.
         </p>
 
-        <div className="bg-white border border-slate-200 rounded-xl shadow-sm p-8">
+        <div className="bg-slate-950 border border-slate-800 rounded-xl shadow-sm p-8">
           <form onSubmit={handleSubmit} className="space-y-6">
             <InputField
               label="Full Name"

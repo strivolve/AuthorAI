@@ -54,21 +54,24 @@ const SignupPage = () => {
     }
   };
   return (
-    <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-slate-950 flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-violet-400 to-violet-500 rounded-full mb-4 shadow-md">
+          <Link
+            to="/"
+            className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-blue-500 to-sky-500 rounded-full mb-4 shadow-md hover:shadow-lg transition-shadow cursor-pointer"
+          >
             <BookOpen className="w-8 h-8 text-white" />
-          </div>
-          <h1 className="text-3xl font-bold text-slate-900">
+          </Link>
+          <h1 className="text-3xl font-bold text-slate-100">
             Create an Account
           </h1>
-          <p className="text-slate-600 mt-2">
+          <p className="text-slate-400 mt-2">
             Start your journey of creating amazing eBooks today.
           </p>
         </div>
 
-        <div className="bg-white border border-slate-200 rounded-xl shadow-lg p-8">
+        <div className="bg-slate-950 border border-slate-800 rounded-xl shadow-lg p-8">
           <form onSubmit={handleSubmit} className="space-y-6">
             <InputField
               label="Full Name"
@@ -108,11 +111,11 @@ const SignupPage = () => {
             </Button>
           </form>
 
-          <p className="text-center text-sm text-slate-600 mt-8">
+          <p className="text-center text-sm text-slate-400 mt-8">
             Already have an account?
             <Link
               to="/login"
-              className="font-medium text-violet-600 hover:text-violet-700"
+              className="font-medium text-blue-400 hover:text-blue-300"
             >
               Sign in
             </Link>

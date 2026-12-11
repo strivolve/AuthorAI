@@ -13,6 +13,10 @@ const chapterSchema = new mongoose.Schema({
     type: String,
     default: "",
   },
+  audiobookUrl: {
+    type: String,
+    default: "",
+  },
 });
 
 const bookSchema = new mongoose.Schema(

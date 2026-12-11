@@ -11,10 +11,10 @@ const Button = ({
 }) => {
   const variants = {
     primary:
-      "bg-gradient-to-r from-violet-400 to-violet-500 hover:bg-violet-700 text-white shadow-sm hover:shadow-md",
-    secondary: "bg-gray-100 hover:bg-gray-200 text-gray-700",
-    ghost: "bg-transparent hover:bg-gray-100 text-gray-700",
-    danger: "bg-transparent hover:bg-red-50 text-red-600",
+      "bg-gradient-to-r from-blue-500 to-sky-500 hover:from-blue-600 hover:to-sky-600 text-white shadow-sm hover:shadow-md",
+    secondary: "bg-slate-800 hover:bg-slate-700 text-slate-100",
+    ghost: "bg-transparent hover:bg-slate-800 text-slate-100",
+    danger: "bg-transparent hover:bg-red-600/10 text-red-400",
   };
 
   const sizes = {

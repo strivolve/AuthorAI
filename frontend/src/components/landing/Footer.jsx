@@ -2,10 +2,10 @@ import { BookOpen, Twitter, Linkedin, Github } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="relative bg-gradient-to-br from-gray-950 via-gray-950 to-purple-950 text-white overflow-hidden">
+    <footer className="relative bg-gradient-to-br from-gray-950 via-gray-950 to-slate-950 text-white overflow-hidden">
       {/* Subtle Background Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-violet-500 rounded-full blur-3xl"></div>
+        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-500 rounded-full blur-3xl"></div>
       </div>
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
@@ -13,16 +13,16 @@ const Footer = () => {
           {/* Brand Section */}
           <div className="md:col-span-5 space-y-6">
             <a href="/" className="flex items-center space-x-2.5 group">
-              <div className="w-10 h-10 bg-gradient-to-br from-violet-500 to-purple-600 rounded-xl flex items-center justify-center shadow-lg shadow-violet-500/30 group-hover:shadow-violet-500/50 transition-all duration-300 group-hover:scale-105">
+              <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center shadow-lg shadow-blue-500/30 group-hover:shadow-blue-500/50 transition-all duration-300 group-hover:scale-105">
                 <BookOpen className="w-5 h-5 text-white" />
               </div>
 
               <span className="text-xl font-semibold tracking-tight">
-                eBook Creator
+                AuthorAI
               </span>
             </a>
 
-            <p className="text-gray-400 leading-relaxed max-w-sm">
+            <p className="text-slate-400 leading-relaxed max-w-sm">
               Create, design, and publish stunning ebooks with the power of AI.
             </p>
 
@@ -31,7 +31,7 @@ const Footer = () => {
               <a
                 href="https://twitter.com"
                 aria-label="Twitter"
-                className="w-10 h-10 bg-white/5 hover:bg-violet-600 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110"
+                className="w-10 h-10 bg-white/5 hover:bg-blue-600 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110"
               >
                 <Twitter className="w-5 h-5" />
               </a>
@@ -39,7 +39,7 @@ const Footer = () => {
               <a
                 href="https://linkedin.com"
                 aria-label="LinkedIn"
-                className="w-10 h-10 bg-white/5 hover:bg-violet-600 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110"
+                className="w-10 h-10 bg-white/5 hover:bg-blue-600 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
@@ -47,7 +47,7 @@ const Footer = () => {
               <a
                 href="https://github.com"
                 aria-label="GitHub"
-                className="w-10 h-10 bg-white/5 hover:bg-violet-600 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110"
+                className="w-10 h-10 bg-white/5 hover:bg-blue-600 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110"
               >
                 <Github className="w-5 h-5" />
               </a>
@@ -62,7 +62,7 @@ const Footer = () => {
                 <li>
                   <a
                     href="#features"
-                    className="text-gray-400 hover:text-violet-400 transition-colors duration-200 text-sm"
+                    className="text-slate-400 hover:text-blue-400 transition-colors duration-200 text-sm"
                   >
                     Features
                   </a>
@@ -70,7 +70,7 @@ const Footer = () => {
                 <li>
                   <a
                     href="#pricing"
-                    className="text-gray-400 hover:text-violet-400 transition-colors duration-200 text-sm"
+                    className="text-slate-400 hover:text-blue-400 transition-colors duration-200 text-sm"
                   >
                     Pricing
                   </a>
@@ -78,7 +78,7 @@ const Footer = () => {
                 <li>
                   <a
                     href="#Templates"
-                    className="text-gray-400 hover:text-violet-400 transition-colors duration-200 text-sm"
+                    className="text-slate-400 hover:text-blue-400 transition-colors duration-200 text-sm"
                   >
                     Features
                   </a>
@@ -92,7 +92,7 @@ const Footer = () => {
                 <li>
                   <a
                     href="#about"
-                    className="text-gray-400 hover:text-violet-400 transition-colors duration-200 text-sm"
+                    className="text-slate-400 hover:text-blue-400 transition-colors duration-200 text-sm"
                   >
                     About
                   </a>
@@ -100,7 +100,7 @@ const Footer = () => {
                 <li>
                   <a
                     href="#contact"
-                    className="text-gray-400 hover:text-violet-400 transition-colors duration-200 text-sm"
+                    className="text-slate-400 hover:text-blue-400 transition-colors duration-200 text-sm"
                   >
                     Contact
                   </a>
@@ -108,7 +108,7 @@ const Footer = () => {
                 <li>
                   <a
                     href="#blog"
-                    className="text-gray-400 hover:text-violet-400 transition-colors duration-200 text-sm"
+                    className="text-slate-400 hover:text-blue-400 transition-colors duration-200 text-sm"
                   >
                     Blog
                   </a>
@@ -122,7 +122,7 @@ const Footer = () => {
                 <li>
                   <a
                     href="#privacy"
-                    className="text-gray-400 hover:text-violet-400 transition-colors duration-200 text-sm"
+                    className="text-slate-400 hover:text-blue-400 transition-colors duration-200 text-sm"
                   >
                     Privacy
                   </a>
@@ -130,7 +130,7 @@ const Footer = () => {
                 <li>
                   <a
                     href="#terms"
-                    className="text-gray-400 hover:text-violet-400 transition-colors duration-200 text-sm"
+                    className="text-slate-400 hover:text-blue-400 transition-colors duration-200 text-sm"
                   >
                     Terms
                   </a>
@@ -143,12 +143,12 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-white/10 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-gray-400 text-sm">
-              © {new Date().getFullYear()} eBook Creator. All rights reserved.
+            <p className="text-slate-400 text-sm">
+              © {new Date().getFullYear()} AuthorAI. All rights reserved.
             </p>
 
-            <p className="text-gray-500 text-sm">
-              Made with <span className="text-violet-400">♥</span> for creators
+            <p className="text-slate-400 text-sm">
+              Made with <span className="text-blue-400">♥</span> for creators
             </p>
           </div>
         </div>

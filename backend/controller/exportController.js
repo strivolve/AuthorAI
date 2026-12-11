@@ -14,7 +14,6 @@ const PDFDocument = require("pdfkit");
 const MarkdownIt = require("markdown-it");
 
 const Book = require("../Models/Book");
-
 const md = new MarkdownIt();
 
 // Typography configuration matching the PDF export

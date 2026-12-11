@@ -20,6 +20,7 @@
     "markdown-it": "^14.1.0",
     "mongoose": "^8.19.2",
     "multer": "^2.0.2",
+    "node-gtts": "^1.2.1",
     "pdfkit": "^0.17.2"
   },
   "devDependencies": {

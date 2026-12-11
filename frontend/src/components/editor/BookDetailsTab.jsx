@@ -16,8 +16,8 @@ const BookDetailsTab = ({
 
   return (
     <div className="p-8 max-w-4xl mx-auto">
-      <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
-        <h3 className="text-lg font-semibold text-slate-900 mb-4">
+      <div className="bg-slate-950 border border-slate-800 rounded-xl p-6 shadow-sm">
+        <h3 className="text-lg font-semibold text-slate-100 mb-4">
           Book Details
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -44,8 +44,8 @@ const BookDetailsTab = ({
         </div>
       </div>
 
-      <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm mt-8">
-        <h3 className="text-lg font-semibold text-slate-900 mb-4">
+      <div className="bg-slate-950 border border-slate-800 rounded-xl p-6 shadow-sm mt-8">
+        <h3 className="text-lg font-semibold text-slate-100 mb-4">
           Cover Image
         </h3>
         <div className="flex items-center gap-6">

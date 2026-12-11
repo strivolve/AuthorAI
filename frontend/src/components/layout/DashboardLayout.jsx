@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Album } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
 import ProfileDropdown from "./ProfileDropdown";
@@ -22,16 +22,16 @@ const DashboardLayout = ({ children }) => {
   }, [ProfileDropdownOpen]);
 
   return (
-    <div className="flex h-screen bg-gray-50">
+    <div className="flex h-screen bg-slate-950">
       <div className="flex-1 flex flex-col">
-        <header className="bg-white/80 backdrop-blur-sm border-b border-gray-200 h-16 flex items-center justify-between px-6 sticky top-0 z-30">
+        <header className="bg-slate-900/80 backdrop-blur-sm border-b border-slate-700 h-16 flex items-center justify-between px-6 sticky top-0 z-30">
           <div className="flex items-center space-x-4">
             <Link className="flex items-center space-x-3" to="/dashboard">
-              <div className="h-8 w-8 bg-gradient-to-br from-violet-400 to-violet-500 rounded-lg flex items-center justify-center">
-                <Album className="h-5 w-5 text-white" />
+              <div className="h-8 w-8 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
+                <BookOpen className="h-5 w-5 text-white" />
               </div>
-              <span className="text-black font-bold text-xl">
-                AI eBook Creator
+              <span className="text-slate-100 font-bold text-xl">
+                AuthorAI
               </span>
             </Link>
           </div>

@@ -1,5 +1,4 @@
 const jwt = require("jsonwebtoken");
-
 const User = require("../Models/User");
 
 const protect = async (req, res, next) => {
